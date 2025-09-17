@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-74.24499740075194,4.573088295732827],[-74.244820882438,4.573958400389237],[-74.24535305057384,4.574216186278555],[-74.24570728213118,4.57339424561397],[-74.24499740075194,4.573088295732827]]]},"properties":{"styleUrl":"#m_ylw-pushpin","icon-scale":1.1,"icon-offset":[20,2],"icon-offset-units":["pixels","pixels"],"icon":"http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png"}}
+]}
